@@ -1,5 +1,7 @@
 # DeutschHub — German B1.1 Study Hub
 
+**Live site:** https://b1hub.netlify.app/
+
 An interactive, single-file web app that helps learners master German at the **B1.1** level. It bundles all 9 course units, a 12-week study plan, timed quizzes, printable reference sheets, and built-in text-to-speech — all in one `index.html` with no build step or backend required.
 
 The interface is available in **German (DE), English (EN), and Spanish (ES)**, switchable on the fly.
@@ -32,7 +34,7 @@ The interface is available in **German (DE), English (EN), and Spanish (ES)**, s
 | 6 | Hilfe: im Krankenhaus und im Alltag | Passive voice, verb *lassen* |
 | 7 | Gut informiert | Präteritum, *seit(dem)* & *bevor* clauses |
 | 8 | Geschichte und Politik | Genitive, *trotz/wegen*, *damit* & *um ... zu* |
-| 9 | Reisen und erleben | Verbs with prepositions, relative clauses |
+| 9 | Reisen und erleben | Verbs with prepositions, relative clauses, infinitive with *zu* |
 
 ---
 
@@ -74,14 +76,16 @@ Use the **DE / EN / ES** switcher in the header to change the interface language
 
 ## Project Structure
 
+```text
 deutschhub/
 ├── index.html # The entire application (UI, data, and logic)
 └── README.md
+```
 
 ***
 
 ## Data & Content
 
-All course data — units, vocabulary, grammar rules, monologues, dialogues, and quiz questions — is stored as JavaScript objects inside `index.html` (`UNITS` and `TIMELINE_DATA`). This makes it easy to extend or translate content without a database.
+All course data — units, vocabulary, grammar rules, monologues, dialogues, and quiz questions — is stored as JavaScript objects inside `index.html` (`UI_TEXT`, `TIMELINE_DATA`, `UNITS`, and `QUIZZES`). This makes it easy to extend or translate content without a database.
 
 ***
