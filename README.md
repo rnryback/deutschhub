@@ -73,3 +73,15 @@ Use the **DE / EN / ES** switcher in the header to change the interface language
 ***
 
 ## Project Structure
+
+deutschhub/
+├── index.html # The entire application (UI, data, and logic)
+└── README.md
+
+***
+
+## Data & Content
+
+All course data — units, vocabulary, grammar rules, monologues, dialogues, and quiz questions — is stored as JavaScript objects inside `index.html` (`UNITS` and `TIMELINE_DATA`). This makes it easy to extend or translate content without a database.
+
+***
